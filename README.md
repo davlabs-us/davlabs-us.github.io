@@ -3,6 +3,7 @@
 Homepage for [davlabs.us](https://davlabs.us/): a single self-contained `index.html` (no build step) linking to the lab's experiments:
 
 - [Serial Pooper](https://davlabs.us/serial-pooper/): retro office stealth platformer (served from the separate [`serial-pooper`](https://github.com/davlabs-us/serial-pooper) repo's Pages)
+- [Getaway Hop](https://davlabs.us/getaway-hop/): retro lane-crossing arcade game (served from the separate [`getaway-hop`](https://github.com/davlabs-us/getaway-hop) repo's Pages)
 - [Dopewar](https://davlabs.us/dopewar/): eight-city trading game (built from `dopewar-source/` in this repo)
 - [Mail My Letter](https://mailmyletter.davalos62.workers.dev/): online service that prints and mails real letters via USPS
 
