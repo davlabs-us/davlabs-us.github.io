@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#081114">
+<meta name="theme-color" content="#0a0a16">
 <meta name="description" content="davLabs: a digital laboratory of playable experiments. Play Serial Pooper, Getaway Hop and Dopewar, or send a real letter with Mail My Letter.">
 <title>davLabs · A digital laboratory</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,23 +11,23 @@
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#081114;--bg2:#0d1a1f;--ink:#e6f2f1;--muted:#8fa7ad;--line:#1f343a;
-  --mint:#72e5ce;--gold:#ffd23a;--poop:#c8762a;--red:#ff4d5e;--sky:#7cc4ff;
+  --bg:#0a0a16;--bg2:#121226;--ink:#eeedf7;--muted:#a09fbf;--line:#24233d;
+  --violet:#9d8cff;--pink:#ff6ad5;--gold:#ffd23a;--poop:#c8762a;--red:#ff4d5e;--sky:#7cc4ff;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-a:focus-visible{outline:2px solid var(--mint);outline-offset:4px;border-radius:4px}
-::selection{background:var(--mint);color:var(--bg)}
+a:focus-visible{outline:2px solid var(--violet);outline-offset:4px;border-radius:4px}
+::selection{background:var(--violet);color:var(--bg)}
 .mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
 
 /* animated lab backdrop */
 .backdrop{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
 .backdrop .grid{position:absolute;inset:-50px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:50px 50px;opacity:.45;animation:drift 30s linear infinite;mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%)}
 .backdrop .glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35}
-.glow.g1{width:520px;height:520px;background:var(--mint);top:-180px;left:-120px;animation:float 18s ease-in-out infinite}
-.glow.g2{width:420px;height:420px;background:#7a5cff;top:30%;right:-160px;opacity:.22;animation:float 22s ease-in-out infinite reverse}
+.glow.g1{width:520px;height:520px;background:var(--violet);top:-180px;left:-120px;animation:float 18s ease-in-out infinite}
+.glow.g2{width:420px;height:420px;background:#3a6bff;top:30%;right:-160px;opacity:.22;animation:float 22s ease-in-out infinite reverse}
 .glow.g3{width:380px;height:380px;background:var(--poop);bottom:-160px;left:30%;opacity:.18;animation:float 26s ease-in-out infinite}
 @keyframes drift{to{transform:translate(50px,50px)}}
 @keyframes float{50%{transform:translate(60px,40px) scale(1.1)}}
@@ -35,26 +35,26 @@ a:focus-visible{outline:2px solid var(--mint);outline-offset:4px;border-radius:4
 .page{max-width:1180px;margin:auto;padding:0 40px}
 header{display:flex;align-items:center;justify-content:space-between;height:96px}
 .logo{font-size:26px;font-weight:700;letter-spacing:-1.2px;display:flex;align-items:center;gap:10px}
-.logo span{color:var(--mint)}
-.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint);animation:pulse 2s ease-in-out infinite}
+.logo span{color:var(--violet)}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--violet);box-shadow:0 0 12px var(--violet);animation:pulse 2s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.35;transform:scale(.8)}}
 nav{display:flex;gap:28px;font-size:14px;color:var(--muted)}
-nav a{transition:color .2s}nav a:hover{color:var(--mint)}
+nav a{transition:color .2s}nav a:hover{color:var(--violet)}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:40px;padding:60px 0 90px}
-.status{display:inline-flex;align-items:center;gap:10px;color:var(--mint);border:1px solid #29504a;background:rgba(114,229,206,.06);padding:8px 14px;border-radius:999px}
-.status i{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px var(--mint);animation:pulse 1.6s infinite}
+.status{display:inline-flex;align-items:center;gap:10px;color:var(--violet);border:1px solid #3d3570;background:rgba(157,140,255,.06);padding:8px 14px;border-radius:999px}
+.status i{width:7px;height:7px;border-radius:50%;background:var(--violet);box-shadow:0 0 10px var(--violet);animation:pulse 1.6s infinite}
 h1{font-size:clamp(52px,7.4vw,96px);font-weight:500;letter-spacing:-.055em;line-height:.98;margin:26px 0 26px}
-h1 .grad{background:linear-gradient(100deg,var(--mint),#a98bff 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 6s ease-in-out infinite}
+h1 .grad{background:linear-gradient(100deg,var(--violet),#ff6ad5 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 6s ease-in-out infinite}
 @keyframes shine{50%{background-position:100% 0}}
 .hero p{font-size:18px;line-height:1.65;color:var(--muted);max-width:440px;margin:0 0 34px}
 .cta{display:flex;gap:14px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:12px;padding:15px 22px;border-radius:10px;font-weight:500;font-size:15px;transition:transform .2s,box-shadow .2s,background .2s}
-.btn.primary{background:var(--mint);color:var(--bg);box-shadow:0 0 0 rgba(114,229,206,0)}
-.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(114,229,206,.35)}
+.btn.primary{background:var(--violet);color:var(--bg);box-shadow:0 0 0 rgba(157,140,255,0)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(157,140,255,.35)}
 .btn.ghost{border:1px solid var(--line);background:rgba(255,255,255,.02)}
-.btn.ghost:hover{border-color:var(--mint);color:var(--mint)}
+.btn.ghost:hover{border-color:var(--violet);color:var(--violet)}
 .flask{aspect-ratio:1;position:relative}
 .flask svg{width:100%;height:100%;overflow:visible}
 .flask .bubble{animation:rise 3.2s ease-in infinite;opacity:0}
@@ -64,9 +64,9 @@ h1 .grad{background:linear-gradient(100deg,var(--mint),#a98bff 55%,var(--gold));
 @keyframes spin{to{transform:rotate(360deg)}}
 
 /* ticker */
-.ticker{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:14px 0;color:var(--muted);background:rgba(8,17,20,.6)}
+.ticker{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:14px 0;color:var(--muted);background:rgba(10,10,22,.6)}
 .ticker div{display:inline-block;animation:scroll 30s linear infinite}
-.ticker span{margin:0 28px}.ticker b{color:var(--mint);font-weight:400}
+.ticker span{margin:0 28px}.ticker b{color:var(--violet);font-weight:400}
 @keyframes scroll{to{transform:translateX(-50%)}}
 
 /* projects */
@@ -109,9 +109,9 @@ h1 .grad{background:linear-gradient(100deg,var(--mint),#a98bff 55%,var(--gold));
 .gh .hopper{animation:hopper 1.4s ease-in-out infinite}
 @keyframes hopper{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-14px)}}
 .gh .lights{animation:blink .5s steps(2) infinite}
-.dw{--accent:var(--mint)}
-.dw .art{background:#162c33}
-.dw .dw-title{position:absolute;inset:0;display:grid;place-items:center;z-index:1;text-align:center;color:#d8f7ee;font-weight:700;font-size:64px;line-height:.86;letter-spacing:-4px}
+.dw{--accent:var(--pink)}
+.dw .art{background:#1a1838}
+.dw .dw-title{position:absolute;inset:0;display:grid;place-items:center;z-index:1;text-align:center;color:#f1edff;font-weight:700;font-size:64px;line-height:.86;letter-spacing:-4px}
 .dw .car{animation:cruise 7s ease-in-out infinite}
 @keyframes cruise{50%{transform:translate(-30px,4px)}}
 
@@ -125,7 +125,7 @@ h1 .grad{background:linear-gradient(100deg,var(--mint),#a98bff 55%,var(--gold));
 /* about */
 .about{display:grid;grid-template-columns:1fr 1fr;gap:50px;padding:90px 0;border-top:1px solid var(--line);margin-top:70px}
 .about h2{font-size:clamp(32px,4vw,46px);font-weight:500;letter-spacing:-.04em;line-height:1.08;margin:12px 0 0}
-.about h2 em{font-style:normal;color:var(--mint)}
+.about h2 em{font-style:normal;color:var(--violet)}
 .about p{color:var(--muted);font-size:17px;line-height:1.75;margin:0 0 20px}
 .stats{display:flex;gap:34px;margin-top:28px}
 .stats div b{display:block;font-size:40px;font-weight:500;letter-spacing:-.04em;color:var(--ink)}
@@ -175,22 +175,22 @@ footer nav{gap:22px}
   <div class="flask" role="img" aria-label="Bubbling laboratory flask on a technical grid">
     <svg viewBox="0 0 500 500" fill="none" aria-hidden="true">
       <defs>
-        <pattern id="hg" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#1b3036" stroke-width=".7"/></pattern>
-        <linearGradient id="liq" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#72e5ce"/><stop offset="1" stop-color="#a98bff"/></linearGradient>
+        <pattern id="hg" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#1e1d36" stroke-width=".7"/></pattern>
+        <linearGradient id="liq" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9d8cff"/><stop offset="1" stop-color="#ff6ad5"/></linearGradient>
       </defs>
       <rect x="35" y="35" width="430" height="430" fill="url(#hg)"/>
-      <g class="ring"><circle cx="250" cy="250" r="190" stroke="#2f4d55" stroke-dasharray="2 10"/><circle cx="440" cy="250" r="5" fill="#ffd23a"/></g>
-      <circle cx="250" cy="250" r="172" stroke="#2f4d55"/>
+      <g class="ring"><circle cx="250" cy="250" r="190" stroke="#34325a" stroke-dasharray="2 10"/><circle cx="440" cy="250" r="5" fill="#ffd23a"/></g>
+      <circle cx="250" cy="250" r="172" stroke="#34325a"/>
       <path d="M182 300h136l29 48q6 10-10 10H164q-13 0-7-10z" fill="url(#liq)" fill-opacity=".35"/>
-      <g stroke="#72e5ce" stroke-width="2.2"><path d="M215 125h70M225 125v95l-72 123q-13 24 15 24h164q28 0 15-24l-72-123v-95"/><path d="M243 180h14M243 201h14M243 222h14"/></g>
-      <circle class="bubble" cx="236" cy="330" r="7" stroke="#72e5ce" stroke-width="2"/>
-      <circle class="bubble" cx="265" cy="335" r="4" fill="#a98bff"/>
+      <g stroke="#9d8cff" stroke-width="2.2"><path d="M215 125h70M225 125v95l-72 123q-13 24 15 24h164q28 0 15-24l-72-123v-95"/><path d="M243 180h14M243 201h14M243 222h14"/></g>
+      <circle class="bubble" cx="236" cy="330" r="7" stroke="#9d8cff" stroke-width="2"/>
+      <circle class="bubble" cx="265" cy="335" r="4" fill="#ff6ad5"/>
       <circle class="bubble" cx="250" cy="325" r="5" stroke="#ffd23a" stroke-width="2"/>
-      <circle class="bubble" cx="222" cy="340" r="3" fill="#72e5ce"/>
-      <g stroke="#3f6a72" stroke-width="2"><path d="M170 250h-45l-24-24H63M327 275h40l28 28h42M287 161h64l29-29h57"/></g>
-      <circle cx="63" cy="226" r="4" fill="#72e5ce"/><circle cx="437" cy="303" r="4" fill="#ffd23a"/><circle cx="437" cy="132" r="4" fill="#a98bff"/>
+      <circle class="bubble" cx="222" cy="340" r="3" fill="#9d8cff"/>
+      <g stroke="#4a4680" stroke-width="2"><path d="M170 250h-45l-24-24H63M327 275h40l28 28h42M287 161h64l29-29h57"/></g>
+      <circle cx="63" cy="226" r="4" fill="#9d8cff"/><circle cx="437" cy="303" r="4" fill="#ffd23a"/><circle cx="437" cy="132" r="4" fill="#ff6ad5"/>
       <g fill="#8fa7ad" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="1"><text x="52" y="56">FIG. 01 / THE EXPERIMENT</text><text x="300" y="452">QUESTION → PROTOTYPE</text></g>
-      <path d="M35 70V35h35M430 465h35v-35" stroke="#72e5ce"/>
+      <path d="M35 70V35h35M430 465h35v-35" stroke="#9d8cff"/>
     </svg>
   </div>
 </section>
@@ -205,7 +205,7 @@ footer nav{gap:22px}
 <div class="page">
 <section class="work" id="work" aria-labelledby="work-title">
   <div class="section-head reveal">
-    <div><span class="mono" style="color:var(--mint)">01 / Active experiments</span><h2 id="work-title">Things you can try right now</h2></div>
+    <div><span class="mono" style="color:var(--violet)">01 / Active experiments</span><h2 id="work-title">Things you can try right now</h2></div>
     <p>Three games and one genuinely useful tool. All free, all running in your browser.</p>
   </div>
 
@@ -263,7 +263,7 @@ footer nav{gap:22px}
     <a class="card dw reveal" href="/dopewar/" aria-label="Play Dopewar">
       <div class="art">
         <span class="badge mono">Trading sim</span>
-        <svg viewBox="0 0 650 420" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true"><circle cx="540" cy="105" r="155" stroke="#345760"/><circle cx="540" cy="105" r="190" stroke="#345760"/><circle cx="540" cy="105" r="225" stroke="#345760"/><path d="M0 330 650 250v170H0z" fill="#102329"/><path d="m-80 390 730-95" stroke="#446a70" stroke-width="35"/><path d="m-80 390 730-95" stroke="#9bd6c8" stroke-width="2" stroke-dasharray="30 20"/><g class="car"><g transform="translate(470 306) rotate(-8)"><path d="m0 6 12-20h40L73 6l10 5v20H-8V13z" fill="#b9e6d6"/><path d="m19-9-8 16h48L47-9z" fill="#28444a"/><rect x="0" y="24" width="15" height="15" rx="4" fill="#0b171d"/><rect x="60" y="24" width="15" height="15" rx="4" fill="#0b171d"/><path d="M-3 15h12m62 0h10" stroke="#d8fff1" stroke-width="4"/></g></g></svg>
+        <svg viewBox="0 0 650 420" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true"><circle cx="540" cy="105" r="155" stroke="#3a3670"/><circle cx="540" cy="105" r="190" stroke="#3a3670"/><circle cx="540" cy="105" r="225" stroke="#3a3670"/><path d="M0 330 650 250v170H0z" fill="#131130"/><path d="m-80 390 730-95" stroke="#4a4682" stroke-width="35"/><path d="m-80 390 730-95" stroke="#c8bfff" stroke-width="2" stroke-dasharray="30 20"/><g class="car"><g transform="translate(470 306) rotate(-8)"><path d="m0 6 12-20h40L73 6l10 5v20H-8V13z" fill="#e4dcff"/><path d="m19-9-8 16h48L47-9z" fill="#2c2950"/><rect x="0" y="24" width="15" height="15" rx="4" fill="#0b0a18"/><rect x="60" y="24" width="15" height="15" rx="4" fill="#0b0a18"/><path d="M-3 15h12m62 0h10" stroke="#fff0fb" stroke-width="4"/></g></g></svg>
         <div class="dw-title" aria-hidden="true">DOPE<br>WAR.</div>
       </div>
       <div class="body">
@@ -309,7 +309,7 @@ footer nav{gap:22px}
 </section>
 
 <section class="about" id="about" aria-labelledby="about-title">
-  <div class="reveal"><span class="mono" style="color:var(--mint)">02 / About the lab</span><h2 id="about-title">Observe. Build.<br><em>Experiment.</em></h2></div>
+  <div class="reveal"><span class="mono" style="color:var(--violet)">02 / About the lab</span><h2 id="about-title">Observe. Build.<br><em>Experiment.</em></h2></div>
   <div class="reveal">
     <p>The lab is where ideas become prototypes. Some experiments are silly (we made a game about pooping in an office), some are practical (mailing real letters from a browser), and all of them start with the same question: <em style="color:var(--ink);font-style:normal">what if?</em></p>
     <p>Write the code, test the hypothesis, ship it, and follow what you discover.</p>
